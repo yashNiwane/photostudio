@@ -20,6 +20,9 @@ export interface PendulumSceneCallbacks {
   onStringSweep?: (points: SweepPoint[]) => void;
   onLeftTurnaround?: () => void;
   onRightTurnaround?: () => void;
+  onCenterCross?: (speedNorm: number, direction: number) => void;
+  onGrab?: () => void;
+  onRelease?: (angleAbs: number) => void;
 }
 
 /**
@@ -48,6 +51,7 @@ export class PendulumScene {
   private readonly dragIntersect = new THREE.Vector3();
   private grabOffsetX = 0;
   private grabOffsetY = 0;
+  private prevX = 0;
   private prevVx = 0;
   private isHovered = false;
   private baseScale = 1;
@@ -346,6 +350,7 @@ export class PendulumScene {
 
     this.canvas.setPointerCapture(e.pointerId);
     this.physics.grab();
+    this.callbacks.onGrab?.();
 
     const worldPt = this.pointerToWorld(e);
     if (worldPt) {
@@ -382,6 +387,7 @@ export class PendulumScene {
       this.canvas.releasePointerCapture(e.pointerId);
     }
     this.physics.release();
+    this.callbacks.onRelease?.(Math.abs(this.physics.angle));
     this.isHovered = this.isPointerOverPendulum(e);
     this.canvas.style.cursor = this.isHovered ? 'grab' : 'default';
   };
@@ -467,12 +473,21 @@ export class PendulumScene {
 
     this.callbacks.onStringSweep?.(this.sweepPoints);
 
+    const crossedCenter =
+      !this.physics.isGrabbed &&
+      ((this.prevX < 0 && this.physics.x >= 0) || (this.prevX > 0 && this.physics.x <= 0));
+    if (crossedCenter && Math.abs(this.physics.vx) > 1.2) {
+      const speedNorm = Math.min(1, Math.abs(this.physics.vx) / 14);
+      this.callbacks.onCenterCross?.(speedNorm, this.physics.vx >= 0 ? 1 : -1);
+    }
+
     if (this.prevVx < 0 && this.physics.vx >= 0 && this.physics.x < -1.0) {
       this.callbacks.onLeftTurnaround?.();
     }
     if (this.prevVx > 0 && this.physics.vx <= 0 && this.physics.x > 1.0) {
       this.callbacks.onRightTurnaround?.();
     }
+    this.prevX = this.physics.x;
     this.prevVx = this.physics.vx;
   }
 

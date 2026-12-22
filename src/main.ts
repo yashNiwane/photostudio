@@ -1,4 +1,8 @@
 import { PendulumScene } from './pendulumScene';
+import { initNav } from './nav';
+import { sound } from './audio';
+
+initNav();
 
 const STUDIO_PHRASES = [
   'Pre-Wedding\nShoot?',
@@ -36,50 +40,42 @@ if (canvas) {
       answerText.style.clipPath = `polygon(0% 0%, ${forward}, 0% 100%)`;
       questionText.style.clipPath = `polygon(100% 0%, 100% 100%, ${backward})`;
     },
-    onRightTurnaround: () => {
-      if (!questionText) {
+    onCenterCross: (speedNorm, direction) => {
+      if (!sound.isRunning()) {
         return;
       }
-      phraseIndex = (phraseIndex + 1) % STUDIO_PHRASES.length;
-      questionText.textContent = STUDIO_PHRASES[phraseIndex];
+      sound.play('whoosh-pendulum', {
+        gain: 0.065 + speedNorm * 0.095,
+        pan: direction * 0.22,
+        rate: 0.92 + speedNorm * 0.18,
+      });
+    },
+    onRightTurnaround: () => {
+      if (questionText) {
+        phraseIndex = (phraseIndex + 1) % STUDIO_PHRASES.length;
+        questionText.textContent = STUDIO_PHRASES[phraseIndex];
+      }
+      if (sound.isRunning()) {
+        sound.play('shutter-film', { pan: 0.28, gain: 0.15 });
+      }
+    },
+    onGrab: () => {
+      sound.play('ui-click', { rate: 0.86, gain: 0.2 });
+    },
+    onRelease: (angleAbs) => {
+      const intensity = Math.min(1, angleAbs / 0.9);
+      sound.play('modal-open', {
+        rate: 0.94 + intensity * 0.14,
+        gain: 0.09 + intensity * 0.1,
+      });
     },
   });
 }
 
-const navToggle = document.querySelector<HTMLButtonElement>('.nav-toggle');
-const navMenu = document.getElementById('nav-menu');
 const navLinks = document.querySelectorAll<HTMLAnchorElement>('.nav-link');
-
-const setNavOpen = (open: boolean) => {
-  if (!navToggle || !navMenu) {
-    return;
-  }
-  navToggle.setAttribute('aria-expanded', String(open));
-  navMenu.classList.toggle('is-open', open);
-};
-
-navToggle?.addEventListener('click', () => {
-  const isOpen = navToggle.getAttribute('aria-expanded') === 'true';
-  setNavOpen(!isOpen);
-});
-
 navLinks.forEach((link) => {
   link.addEventListener('click', () => {
     navLinks.forEach((item) => item.classList.remove('is-active'));
     link.classList.add('is-active');
-    setNavOpen(false);
   });
-});
-
-document.addEventListener('keydown', (e) => {
-  if (e.key === 'Escape') {
-    setNavOpen(false);
-  }
-});
-
-document.addEventListener('click', (e) => {
-  const target = e.target as Node | null;
-  if (target && !target.parentElement?.closest('.site-nav')) {
-    setNavOpen(false);
-  }
 });
