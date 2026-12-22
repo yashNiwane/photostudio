@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Services — Your Studio Name</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/src/style.css" />
+    <link rel="stylesheet" href="/src/pages.css" />
+  </head>
+  <body class="page-scrollable">
+    <header class="site-header page-header-solid">
+      <nav class="site-nav" aria-label="Primary Navigation">
+        <a href="/" class="nav-brand">
+          <img src="/studio-logo.jpg" alt="Your Studio Name logo" class="nav-brand-logo" />
+          <span class="nav-brand-text">Your Studio Name</span>
+        </a>
+
+        <button
+          type="button"
+          class="nav-toggle"
+          aria-expanded="false"
+          aria-controls="nav-menu"
+          aria-label="Toggle navigation menu"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <ul class="nav-links" id="nav-menu">
+          <li><a href="/" class="nav-link">Home</a></li>
+          <li><a href="/gallery.html" class="nav-link">Gallery</a></li>
+          <li><a href="/services.html" class="nav-link is-active">Services</a></li>
+          <li><a href="/about.html" class="nav-link">About</a></li>
+          <li><a href="/reviews.html" class="nav-link">Reviews</a></li>
+          <li><a href="/contact.html" class="nav-link nav-link-cta">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main class="page-main">
+      <section class="page-hero">
+        <h1 class="page-title">Services</h1>
+      </section>
+
+      <section class="services-grid" aria-label="Photography Services">
+        <article class="service-card">
+          <img src="https://images.unsplash.com/photo-1583939003579-730e3918a45a?auto=format&fit=crop&w=800&q=80" alt="Indian Pre-Wedding Shoot" class="service-card-img" loading="lazy" />
+          <div class="service-card-body">
+            <h2 class="service-card-title">Pre-Wedding Shoot</h2>
+            <p class="service-card-desc">Location scouting, outfit styling guidance, and cinematic golden-hour storytelling crafted around your chemistry.</p>
+            <a href="/contact.html" class="service-card-link">Book Pre-Wedding &rarr;</a>
+          </div>
+        </article>
+
+        <article class="service-card">
+          <img src="https://images.unsplash.com/photo-1604608672516-f1b9b1d37076?auto=format&fit=crop&w=800&q=80" alt="Indian Wedding Shoot" class="service-card-img" loading="lazy" />
+          <div class="service-card-body">
+            <h2 class="service-card-title">Wedding Shoot</h2>
+            <p class="service-card-desc">Full-day candid and traditional coverage, 4K highlight films, and heirloom-grade color-graded galleries.</p>
+            <a href="/contact.html" class="service-card-link">Book Wedding &rarr;</a>
+          </div>
+        </article>
+
+        <article class="service-card">
+          <img src="https://images.unsplash.com/photo-1596464716127-f2a82984de30?auto=format&fit=crop&w=800&q=80" alt="Indian Kids Photoshoot" class="service-card-img" loading="lazy" />
+          <div class="service-card-body">
+            <h2 class="service-card-title">Kids &amp; Birthday Shoot</h2>
+            <p class="service-card-desc">Playful, stress-free studio and outdoor sessions designed to capture genuine smiles and milestone moments.</p>
+            <a href="/contact.html" class="service-card-link">Book Kids Shoot &rarr;</a>
+          </div>
+        </article>
+
+        <article class="service-card">
+          <img src="https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=800&q=80" alt="Indian Model Portfolio Shoot" class="service-card-img" loading="lazy" />
+          <div class="service-card-body">
+            <h2 class="service-card-title">Model Portfolio</h2>
+            <p class="service-card-desc">Editorial lighting, multiple backdrop setups, and high-end retouching for agency submissions and personal branding.</p>
+            <a href="/contact.html" class="service-card-link">Book Portfolio &rarr;</a>
+          </div>
+        </article>
+
+        <article class="service-card">
+          <img src="https://images.unsplash.com/photo-1611591437281-460bfbe1220a?auto=format&fit=crop&w=800&q=80" alt="Indian Product & Advertisement Shoot" class="service-card-img" loading="lazy" />
+          <div class="service-card-body">
+            <h2 class="service-card-title">Product &amp; Ads</h2>
+            <p class="service-card-desc">Crisp e-commerce packshots, lifestyle setups, and commercial campaign visuals built to convert.</p>
+            <a href="/contact.html" class="service-card-link">Book Commercial &rarr;</a>
+          </div>
+        </article>
+
+        <article class="service-card">
+          <img src="https://images.unsplash.com/photo-1564507592333-c60657eea523?auto=format&fit=crop&w=800&q=80" alt="Indian Real Estate Shoot" class="service-card-img" loading="lazy" />
+          <div class="service-card-body">
+            <h2 class="service-card-title">Real Estate &amp; Interiors</h2>
+            <p class="service-card-desc">Wide-angle architectural framing, balanced natural-and-flash lighting, and twilight exteriors for properties.</p>
+            <a href="/contact.html" class="service-card-link">Book Real Estate &rarr;</a>
+          </div>
+        </article>
+      </section>
+    </main>
+
+    <script type="module" src="/src/page.ts"></script>
+  </body>
+</html>

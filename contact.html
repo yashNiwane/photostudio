@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact — Your Studio Name</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/src/style.css" />
+    <link rel="stylesheet" href="/src/pages.css" />
+  </head>
+  <body class="page-scrollable">
+    <header class="site-header page-header-solid">
+      <nav class="site-nav" aria-label="Primary Navigation">
+        <a href="/" class="nav-brand">
+          <img
+            src="/studio-logo.jpg"
+            alt="Your Studio Name logo"
+            class="nav-brand-logo"
+          />
+          <span class="nav-brand-text">Your Studio Name</span>
+        </a>
+
+        <button
+          type="button"
+          class="nav-toggle"
+          aria-expanded="false"
+          aria-controls="nav-menu"
+          aria-label="Toggle navigation menu"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <ul class="nav-links" id="nav-menu">
+          <li><a href="/" class="nav-link">Home</a></li>
+          <li><a href="/gallery.html" class="nav-link">Gallery</a></li>
+          <li><a href="/services.html" class="nav-link">Services</a></li>
+          <li><a href="/about.html" class="nav-link">About</a></li>
+          <li><a href="/reviews.html" class="nav-link">Reviews</a></li>
+          <li><a href="/contact.html" class="nav-link nav-link-cta is-active">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main class="page-main">
+      <section class="page-hero">
+        <h1 class="page-title">Contact</h1>
+      </section>
+
+      <section class="contact-grid" aria-label="Booking Form and Map">
+        <div class="contact-form-card">
+          <form class="contact-form" id="contact-form">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">Full Name</label>
+                <input type="text" id="name" name="name" placeholder="Your name" required />
+              </div>
+              <div class="form-group">
+                <label for="phone">Phone / WhatsApp</label>
+                <input type="tel" id="phone" name="phone" placeholder="+91 98765 43210" required />
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" placeholder="you@example.com" required />
+              </div>
+              <div class="form-group">
+                <label for="shoot-type">Shoot Type</label>
+                <select id="shoot-type" name="shootType" required>
+                  <option value="Pre-Wedding Shoot">Pre-Wedding Shoot</option>
+                  <option value="Wedding Shoot">Wedding Shoot</option>
+                  <option value="Kids Photoshoot">Kids Photoshoot</option>
+                  <option value="Model Portfolio Shoot">Model Portfolio Shoot</option>
+                  <option value="Birthday Shoot">Birthday Shoot</option>
+                  <option value="Product Shoot">Product Shoot</option>
+                  <option value="Real Estate Shoot">Real Estate Shoot</option>
+                  <option value="Advertisement Shoot">Advertisement Shoot</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="date">Preferred Date</label>
+              <input type="date" id="date" name="date" />
+            </div>
+
+            <div class="form-group">
+              <label for="message">Tell us about your shoot</label>
+              <textarea id="message" name="message" rows="4" placeholder="Location, number of outfits, references, or any questions..." required></textarea>
+            </div>
+
+            <button type="submit" class="form-submit-btn">Send Inquiry</button>
+
+            <div class="form-status" id="form-status" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+
+        <div class="contact-map-inline" aria-label="Studio Map Location">
+          <iframe
+            title="Studio Location Map"
+            src="https://www.google.com/maps?q=Pune,Maharashtra,India&output=embed"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            allowfullscreen
+          ></iframe>
+        </div>
+      </section>
+
+      <aside class="contact-info-card" aria-label="Studio Contact Details">
+        <div class="contact-info-item">
+          <h3>WhatsApp &amp; Phone</h3>
+          <a href="https://wa.me/919356965876" target="_blank" rel="noopener noreferrer">+91 93569 65876</a>
+        </div>
+
+        <div class="contact-info-item">
+          <h3>Email</h3>
+          <a href="mailto:hello@yourstudioname.com">hello@yourstudioname.com</a>
+        </div>
+
+        <div class="contact-info-item">
+          <h3>Studio Location</h3>
+          <p>Studio 24, Creative District,<br />Pune, Maharashtra 411001</p>
+        </div>
+
+        <div class="contact-info-item">
+          <h3>Studio Hours</h3>
+          <p>Mon – Sat: 10:00 AM – 8:00 PM<br />Sunday: By Appointment</p>
+        </div>
+
+        <div class="contact-info-item">
+          <h3>Follow Us</h3>
+          <div class="contact-socials">
+            <a
+              href="https://www.instagram.com/creoxy0/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-link"
+              aria-label="Instagram"
+            >
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2.5" y="2.5" width="19" height="19" rx="5" />
+                <circle cx="12" cy="12" r="4.2" />
+                <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
+              </svg>
+            </a>
+            <a
+              href="https://www.youtube.com/@Solution-i-got"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-link"
+              aria-label="YouTube"
+            >
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M22 12s0-4.2-.5-6a2.8 2.8 0 0 0-2-2C17.7 3.5 12 3.5 12 3.5s-5.7 0-7.5.5a2.8 2.8 0 0 0-2 2C2 7.8 2 12 2 12s0 4.2.5 6a2.8 2.8 0 0 0 2 2c1.8.5 7.5.5 7.5.5s5.7 0 7.5-.5a2.8 2.8 0 0 0 2-2c.5-1.8.5-6 .5-6Z" />
+                <polygon points="10 15.5 16 12 10 8.5 10 15.5" fill="currentColor" stroke="none" />
+              </svg>
+            </a>
+            <a
+              href="https://www.facebook.com/p/Creoxy-61597113816502/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-link"
+              aria-label="Facebook"
+            >
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
+              </svg>
+            </a>
+            <a
+              href="https://wa.me/919356965876"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-link"
+              aria-label="WhatsApp"
+            >
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M3 21l1.65-3.8a9 9 0 1 1 3.4 2.9L3 21" />
+                <path d="M9 10a.5.5 0 0 0 1 0V9a.5.5 0 0 0-1 0v1a5 5 0 0 0 5 5h1a.5.5 0 0 0 0-1h-1a.5.5 0 0 0 0 1" />
+              </svg>
+            </a>
+          </div>
+        </div>
+      </aside>
+    </main>
+
+    <script type="module" src="/src/contact.ts"></script>
+  </body>
+</html>

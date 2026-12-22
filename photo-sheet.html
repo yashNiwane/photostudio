@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Photo Contact Sheet</title>
+    <style>
+      body {
+        margin: 0;
+        padding: 24px;
+        background: #111113;
+        color: #fff;
+        font-family: system-ui, -apple-system, sans-serif;
+      }
+      h1 {
+        margin: 0 0 20px;
+        font-size: 1.5rem;
+      }
+      .sheet {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+        gap: 16px;
+      }
+      .item {
+        background: #1c1c20;
+        border: 1px solid rgba(255, 255, 255, 0.12);
+        border-radius: 12px;
+        overflow: hidden;
+      }
+      .item img {
+        width: 100%;
+        height: 220px;
+        object-fit: cover;
+        display: block;
+      }
+      .meta {
+        padding: 10px 12px;
+        font-size: 0.82rem;
+        line-height: 1.4;
+      }
+      .meta strong {
+        display: block;
+        font-size: 0.9rem;
+        margin-bottom: 4px;
+      }
+      .meta code {
+        display: block;
+        margin-top: 6px;
+        font-size: 0.72rem;
+        color: #a1a1aa;
+        word-break: break-all;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Photo Contact Sheet (All Used Photos)</h1>
+    <div class="sheet">
+      <div class="item">
+        <img src="https://images.unsplash.com/photo-1583939003579-730e3918a45a?auto=format&fit=crop&w=600&q=80" alt="Royal Udaipur Sunset" />
+        <div class="meta"><strong>Royal Udaipur Sunset</strong>Pre-Wedding<code>photo-1583939003579-730e3918a45a</code></div>
+      </div>
+      <div class="item">
+        <img src="https://images.unsplash.com/photo-1604608672516-f1b9b1d37076?auto=format&fit=crop&w=600&q=80" alt="Sacred Pheras" />
+        <div class="meta"><strong>Sacred Pheras</strong>Wedding<code>photo-1604608672516-f1b9b1d37076</code></div>
+      </div>
+      <div class="item">
+        <img src="https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=600&q=80" alt="Heritage Silk Editorial" />
+        <div class="meta"><strong>Heritage Silk Editorial</strong>Model Portfolio<code>photo-1610030469983-98e550d6193c</code></div>
+      </div>
+      <div class="item">
+        <img src="https://images.unsplash.com/photo-1596464716127-f2a82984de30?auto=format&fit=crop&w=600&q=80" alt="Festive Smiles" />
+        <div class="meta"><strong>Festive Smiles</strong>Kids<code>photo-1596464716127-f2a82984de30</code></div>
+      </div>
+      <div class="item">
+        <img src="https://images.unsplash.com/photo-1611591437281-460bfbe1220a?auto=format&fit=crop&w=600&q=80" alt="Bridal Kundan Jewelry" />
+        <div class="meta"><strong>Bridal Kundan Jewelry</strong>Product<code>photo-1611591437281-460bfbe1220a</code></div>
+      </div>
+      <div class="item">
+        <img src="https://images.unsplash.com/photo-1564507592333-c60657eea523?auto=format&fit=crop&w=600&q=80" alt="Jaipur Courtyard Villa" />
+        <div class="meta"><strong>Jaipur Courtyard Villa</strong>Real Estate<code>photo-1564507592333-c60657eea523</code></div>
+      </div>
+      <div class="item">
+        <img src="https://images.unsplash.com/photo-1591604466107-ec97de577aff?auto=format&fit=crop&w=600&q=80" alt="Monsoon Romance" />
+        <div class="meta"><strong>Monsoon Romance</strong>Pre-Wedding<code>photo-1591604466107-ec97de577aff</code></div>
+      </div>
+      <div class="item">
+        <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=600&q=80" alt="Studio Portrait" />
+        <div class="meta"><strong>Studio Portrait</strong>Model Portfolio<code>photo-1506794778202-cad84cf45f1d</code></div>
+      </div>
+      <div class="item">
+        <img src="https://images.unsplash.com/photo-1617627143750-d86bc21e42bb?auto=format&fit=crop&w=600&q=80" alt="Haldi & Marigold / Festive Couture" />
+        <div class="meta"><strong>Haldi &amp; Marigold</strong>Wedding / Portfolio<code>photo-1617627143750-d86bc21e42bb</code></div>
+      </div>
+      <div class="item">
+        <img src="https://images.unsplash.com/photo-1544717305-2782549b5136?auto=format&fit=crop&w=600&q=80" alt="Diwali Glow" />
+        <div class="meta"><strong>Diwali Glow</strong>Kids<code>photo-1544717305-2782549b5136</code></div>
+      </div>
+      <div class="item">
+        <img src="https://images.unsplash.com/photo-1596040033229-a9821ebd058d?auto=format&fit=crop&w=600&q=80" alt="Artisan Chai & Spices" />
+        <div class="meta"><strong>Artisan Chai &amp; Spices</strong>Product<code>photo-1596040033229-a9821ebd058d</code></div>
+      </div>
+      <div class="item">
+        <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=600&q=80" alt="Mumbai Penthouse" />
+        <div class="meta"><strong>Mumbai Penthouse</strong>Real Estate<code>photo-1512917774080-9991f1c4c750</code></div>
+      </div>
+      <div class="item">
+        <img src="https://images.unsplash.com/photo-1595526114035-0d45ed16cfbf?auto=format&fit=crop&w=600&q=80" alt="Palace Arches" />
+        <div class="meta"><strong>Palace Arches</strong>Pre-Wedding<code>photo-1595526114035-0d45ed16cfbf</code></div>
+      </div>
+      <div class="item">
+        <img src="https://images.unsplash.com/photo-1595407753234-0882f1e77954?auto=format&fit=crop&w=600&q=80" alt="Mehendi Details" />
+        <div class="meta"><strong>Mehendi Details</strong>Wedding<code>photo-1595407753234-0882f1e77954</code></div>
+      </div>
+    </div>
+  </body>
+</html>

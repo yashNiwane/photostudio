@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gallery — Your Studio Name</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/src/style.css" />
+    <link rel="stylesheet" href="/src/pages.css" />
+  </head>
+  <body class="page-scrollable">
+    <header class="site-header page-header-solid">
+      <nav class="site-nav" aria-label="Primary Navigation">
+        <a href="/" class="nav-brand">
+          <img
+            src="/studio-logo.jpg"
+            alt="Your Studio Name logo"
+            class="nav-brand-logo"
+          />
+          <span class="nav-brand-text">Your Studio Name</span>
+        </a>
+
+        <button
+          type="button"
+          class="nav-toggle"
+          aria-expanded="false"
+          aria-controls="nav-menu"
+          aria-label="Toggle navigation menu"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <ul class="nav-links" id="nav-menu">
+          <li><a href="/" class="nav-link">Home</a></li>
+          <li><a href="/gallery.html" class="nav-link is-active">Gallery</a></li>
+          <li><a href="/services.html" class="nav-link">Services</a></li>
+          <li><a href="/about.html" class="nav-link">About</a></li>
+          <li><a href="/reviews.html" class="nav-link">Reviews</a></li>
+          <li><a href="/contact.html" class="nav-link nav-link-cta">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main class="page-main">
+      <section class="page-hero">
+        <h1 class="page-title">Gallery</h1>
+      </section>
+
+      <div class="gallery-filters" role="group" aria-label="Filter gallery by category">
+        <button type="button" class="filter-btn is-active" data-filter="all">All</button>
+        <button type="button" class="filter-btn" data-filter="pre-wedding">Pre-Wedding</button>
+        <button type="button" class="filter-btn" data-filter="wedding">Wedding</button>
+        <button type="button" class="filter-btn" data-filter="kids">Kids</button>
+        <button type="button" class="filter-btn" data-filter="portfolio">Model Portfolio</button>
+        <button type="button" class="filter-btn" data-filter="product">Product</button>
+        <button type="button" class="filter-btn" data-filter="real-estate">Real Estate</button>
+      </div>
+
+      <section class="gallery-grid" aria-label="Photo Gallery">
+        <article class="gallery-card" data-category="pre-wedding" data-category-label="Pre-Wedding" data-title="Royal Udaipur Sunset">
+          <img src="/gallery/pre-wedding-1.jpg" alt="Indian couple pre-wedding shoot in palace courtyard" loading="lazy" />
+          <div class="gallery-card-overlay">
+            <span class="gallery-card-category">Pre-Wedding</span>
+            <h2 class="gallery-card-title">Royal Udaipur Sunset</h2>
+          </div>
+        </article>
+
+        <article class="gallery-card" data-category="kids" data-category-label="Kids" data-title="Festive Smiles">
+          <img src="/gallery/kids-1.jpg" alt="Smiling Indian child in festive kurta" loading="lazy" />
+          <div class="gallery-card-overlay">
+            <span class="gallery-card-category">Kids</span>
+            <h2 class="gallery-card-title">Festive Smiles</h2>
+          </div>
+        </article>
+
+        <article class="gallery-card" data-category="portfolio" data-category-label="Model Portfolio" data-title="Heritage Silk Editorial">
+          <img src="https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=900&q=80" alt="Indian model in traditional silk saree" loading="lazy" />
+          <div class="gallery-card-overlay">
+            <span class="gallery-card-category">Model Portfolio</span>
+            <h2 class="gallery-card-title">Heritage Silk Editorial</h2>
+          </div>
+        </article>
+
+        <article class="gallery-card" data-category="wedding" data-category-label="Wedding" data-title="Bridal Silk &amp; Temple Gold">
+          <img src="https://images.unsplash.com/photo-1617627143750-d86bc21e42bb?auto=format&fit=crop&w=900&q=80" alt="Indian bride in red and gold silk saree" loading="lazy" />
+          <div class="gallery-card-overlay">
+            <span class="gallery-card-category">Wedding</span>
+            <h2 class="gallery-card-title">Bridal Silk &amp; Temple Gold</h2>
+          </div>
+        </article>
+
+        <article class="gallery-card" data-category="product" data-category-label="Product" data-title="Bridal Kundan Jewelry">
+          <img src="https://images.unsplash.com/photo-1611591437281-460bfbe1220a?auto=format&fit=crop&w=900&q=80" alt="Indian gold and diamond bangle" loading="lazy" />
+          <div class="gallery-card-overlay">
+            <span class="gallery-card-category">Product</span>
+            <h2 class="gallery-card-title">Bridal Kundan Jewelry</h2>
+          </div>
+        </article>
+
+        <article class="gallery-card" data-category="product" data-category-label="Product" data-title="Artisan Chai &amp; Spices">
+          <img src="https://images.unsplash.com/photo-1596040033229-a9821ebd058d?auto=format&fit=crop&w=900&q=80" alt="Indian spices product photography" loading="lazy" />
+          <div class="gallery-card-overlay">
+            <span class="gallery-card-category">Product</span>
+            <h2 class="gallery-card-title">Artisan Chai &amp; Spices</h2>
+          </div>
+        </article>
+
+        <article class="gallery-card" data-category="real-estate" data-category-label="Real Estate" data-title="Taj Heritage Architecture">
+          <img src="https://images.unsplash.com/photo-1564507592333-c60657eea523?auto=format&fit=crop&w=1000&q=80" alt="Taj Mahal heritage architecture" loading="lazy" />
+          <div class="gallery-card-overlay">
+            <span class="gallery-card-category">Real Estate</span>
+            <h2 class="gallery-card-title">Taj Heritage Architecture</h2>
+          </div>
+        </article>
+
+        <article class="gallery-card" data-category="real-estate" data-category-label="Real Estate" data-title="Luxury Poolside Villa">
+          <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=1000&q=80" alt="Modern luxury villa with pool" loading="lazy" />
+          <div class="gallery-card-overlay">
+            <span class="gallery-card-category">Real Estate</span>
+            <h2 class="gallery-card-title">Luxury Poolside Villa</h2>
+          </div>
+        </article>
+      </section>
+    </main>
+
+    <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-label="Image preview">
+      <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Close preview">&times;</button>
+      <button type="button" class="lightbox-prev" id="lightbox-prev" aria-label="Previous image">&#8249;</button>
+      <div class="lightbox-content">
+        <img src="" alt="" class="lightbox-img" id="lightbox-img" />
+        <div class="lightbox-caption">
+          <div class="lightbox-caption-cat" id="lightbox-cat"></div>
+          <div class="lightbox-caption-title" id="lightbox-title"></div>
+        </div>
+      </div>
+      <button type="button" class="lightbox-next" id="lightbox-next" aria-label="Next image">&#8250;</button>
+    </div>
+
+    <script type="module" src="/src/gallery.ts"></script>
+  </body>
+</html>

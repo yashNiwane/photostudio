@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About — Your Studio Name</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/src/style.css" />
+    <link rel="stylesheet" href="/src/pages.css" />
+  </head>
+  <body class="page-scrollable">
+    <header class="site-header page-header-solid">
+      <nav class="site-nav" aria-label="Primary Navigation">
+        <a href="/" class="nav-brand">
+          <img src="/studio-logo.jpg" alt="Your Studio Name logo" class="nav-brand-logo" />
+          <span class="nav-brand-text">Your Studio Name</span>
+        </a>
+
+        <button
+          type="button"
+          class="nav-toggle"
+          aria-expanded="false"
+          aria-controls="nav-menu"
+          aria-label="Toggle navigation menu"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <ul class="nav-links" id="nav-menu">
+          <li><a href="/" class="nav-link">Home</a></li>
+          <li><a href="/gallery.html" class="nav-link">Gallery</a></li>
+          <li><a href="/services.html" class="nav-link">Services</a></li>
+          <li><a href="/about.html" class="nav-link is-active">About</a></li>
+          <li><a href="/reviews.html" class="nav-link">Reviews</a></li>
+          <li><a href="/contact.html" class="nav-link nav-link-cta">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main class="page-main">
+      <section class="page-hero">
+        <h1 class="page-title">About</h1>
+      </section>
+
+      <section class="about-split">
+        <img
+          src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=1000&q=80"
+          alt="Studio camera gear and lighting setup"
+          class="about-image"
+          loading="lazy"
+        />
+        <div class="about-copy">
+          <h2>Every frame is built with intention.</h2>
+          <p>
+            Based in Pune and available across India, we craft pre-wedding, wedding, portrait, and commercial visuals with clean light and timeless framing.
+          </p>
+          <div class="about-stats">
+            <div class="stat-box">
+              <div class="stat-num">500+</div>
+              <div class="stat-label">Shoots Completed</div>
+            </div>
+            <div class="stat-box">
+              <div class="stat-num">8+</div>
+              <div class="stat-label">Shoot Categories</div>
+            </div>
+            <div class="stat-box">
+              <div class="stat-num">4.9&#9733;</div>
+              <div class="stat-label">Client Rating</div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script type="module" src="/src/page.ts"></script>
+  </body>
+</html>
