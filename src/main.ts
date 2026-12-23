@@ -79,3 +79,31 @@ navLinks.forEach((link) => {
     link.classList.add('is-active');
   });
 });
+
+// Scroll-triggered reveal for home sections
+const reveals = document.querySelectorAll<HTMLElement>('.reveal');
+if (reveals.length > 0 && 'IntersectionObserver' in window) {
+  const observer = new IntersectionObserver(
+    (entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('is-visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    },
+    { threshold: 0.12 }
+  );
+  reveals.forEach((el) => observer.observe(el));
+} else {
+  reveals.forEach((el) => el.classList.add('is-visible'));
+}
+
+// Mouse-following spotlight effect on service cards
+document.querySelectorAll<HTMLElement>('.spotlight-card').forEach((card) => {
+  card.addEventListener('pointermove', (e) => {
+    const rect = card.getBoundingClientRect();
+    card.style.setProperty('--spot-x', `${e.clientX - rect.left}px`);
+    card.style.setProperty('--spot-y', `${e.clientY - rect.top}px`);
+  });
+});

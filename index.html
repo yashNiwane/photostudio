@@ -11,8 +11,9 @@
       rel="stylesheet"
     />
     <link rel="stylesheet" href="/src/style.css" />
+    <link rel="stylesheet" href="/src/home.css" />
   </head>
-  <body>
+  <body class="home-scrollable">
     <header class="site-header">
       <nav class="site-nav" aria-label="Primary Navigation">
         <a href="#home" class="nav-brand">
@@ -115,7 +116,345 @@
           <span>Contact Now</span>
         </a>
       </div>
+
+      <a href="#gallery" class="hero-scroll-cue" aria-label="Scroll to Gallery">
+        <span>Scroll</span>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="m6 9 6 6 6-6" />
+        </svg>
+      </a>
     </main>
+
+    <!-- Gallery Section (Light Mode + Magic UI Bento Grid & Dot Pattern) -->
+    <section class="home-section home-gallery" id="gallery" aria-labelledby="gallery-heading">
+      <div class="magic-dot-pattern" aria-hidden="true"></div>
+      <div class="home-container">
+        <header class="section-header reveal">
+          <span class="magic-pill">
+            <span class="magic-pill-dot" aria-hidden="true"></span>
+            Selected Works
+          </span>
+          <h2 class="section-title" id="gallery-heading">
+            Stories Framed in <span class="magic-gradient-text">Light</span>
+          </h2>
+          <p class="section-subtitle">
+            From golden-hour pre-weddings to crisp commercial campaigns — a glimpse into the moments we capture.
+          </p>
+        </header>
+
+        <div class="bento-grid">
+          <a href="/gallery.html" class="bento-card bento-span-2 bento-tall reveal">
+            <img src="/gallery/pre-wedding-1.jpg" alt="Indian couple pre-wedding shoot in palace courtyard" loading="lazy" />
+            <div class="bento-overlay">
+              <span class="bento-tag">Pre-Wedding</span>
+              <h3 class="bento-title">Royal Udaipur Sunset</h3>
+            </div>
+          </a>
+
+          <a href="/gallery.html" class="bento-card reveal">
+            <img src="https://images.unsplash.com/photo-1617627143750-d86bc21e42bb?auto=format&fit=crop&w=900&q=80" alt="Indian bride in red and gold silk saree" loading="lazy" />
+            <div class="bento-overlay">
+              <span class="bento-tag">Wedding</span>
+              <h3 class="bento-title">Bridal Silk &amp; Temple Gold</h3>
+            </div>
+          </a>
+
+          <a href="/gallery.html" class="bento-card reveal">
+            <img src="/gallery/kids-1.jpg" alt="Smiling Indian child in festive kurta" loading="lazy" />
+            <div class="bento-overlay">
+              <span class="bento-tag">Kids</span>
+              <h3 class="bento-title">Festive Smiles</h3>
+            </div>
+          </a>
+
+          <a href="/gallery.html" class="bento-card reveal">
+            <img src="https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=900&q=80" alt="Indian model in traditional silk saree" loading="lazy" />
+            <div class="bento-overlay">
+              <span class="bento-tag">Model Portfolio</span>
+              <h3 class="bento-title">Heritage Silk Editorial</h3>
+            </div>
+          </a>
+
+          <a href="/gallery.html" class="bento-card reveal">
+            <img src="https://images.unsplash.com/photo-1611591437281-460bfbe1220a?auto=format&fit=crop&w=900&q=80" alt="Indian gold and diamond bangle" loading="lazy" />
+            <div class="bento-overlay">
+              <span class="bento-tag">Product</span>
+              <h3 class="bento-title">Bridal Kundan Jewelry</h3>
+            </div>
+          </a>
+
+          <a href="/gallery.html" class="bento-card bento-span-2 reveal">
+            <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=1000&q=80" alt="Modern luxury villa with pool" loading="lazy" />
+            <div class="bento-overlay">
+              <span class="bento-tag">Real Estate</span>
+              <h3 class="bento-title">Luxury Poolside Villa</h3>
+            </div>
+          </a>
+        </div>
+
+        <div class="section-cta reveal">
+          <a href="/gallery.html" class="magic-shimmer-btn">
+            <span>View Complete Gallery</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M5 12h14" />
+              <path d="m12 5 7 7-7 7" />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section (Light Mode + Magic UI Spotlight Cards) -->
+    <section class="home-section home-services" id="services" aria-labelledby="services-heading">
+      <div class="home-container">
+        <header class="section-header reveal">
+          <span class="magic-pill">
+            <span class="magic-pill-dot" aria-hidden="true"></span>
+            What We Do
+          </span>
+          <h2 class="section-title" id="services-heading">
+            Our <span class="magic-gradient-text">Services</span>
+          </h2>
+          <p class="section-subtitle">
+            Tailored photography and film coverage for celebrations, portraits, and brands.
+          </p>
+        </header>
+
+        <div class="spotlight-grid">
+          <article class="spotlight-card reveal">
+            <div class="spotlight-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" />
+              </svg>
+            </div>
+            <h3>Pre-Wedding Shoot</h3>
+            <p>Location scouting, outfit styling guidance, and cinematic golden-hour storytelling crafted around your chemistry.</p>
+            <a href="/contact.html" class="spotlight-link">Book Pre-Wedding <span aria-hidden="true">&rarr;</span></a>
+          </article>
+
+          <article class="spotlight-card reveal">
+            <div class="spotlight-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z" />
+                <circle cx="12" cy="13" r="4" />
+              </svg>
+            </div>
+            <h3>Wedding Shoot</h3>
+            <p>Full-day candid and traditional coverage, 4K highlight films, and heirloom-grade color-graded galleries.</p>
+            <a href="/contact.html" class="spotlight-link">Book Wedding <span aria-hidden="true">&rarr;</span></a>
+          </article>
+
+          <article class="spotlight-card reveal">
+            <div class="spotlight-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10" />
+                <path d="M8 14s1.5 2 4 2 4-2 4-2" />
+                <line x1="9" y1="9" x2="9.01" y2="9" />
+                <line x1="15" y1="9" x2="15.01" y2="9" />
+              </svg>
+            </div>
+            <h3>Kids &amp; Birthday Shoot</h3>
+            <p>Playful, stress-free studio and outdoor sessions designed to capture genuine smiles and milestone moments.</p>
+            <a href="/contact.html" class="spotlight-link">Book Kids Shoot <span aria-hidden="true">&rarr;</span></a>
+          </article>
+
+          <article class="spotlight-card reveal">
+            <div class="spotlight-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2l2.4 7.4H22l-6.2 4.5 2.4 7.4L12 16.8l-6.2 4.5 2.4-7.4L2 9.4h7.6z" />
+              </svg>
+            </div>
+            <h3>Model Portfolio</h3>
+            <p>Editorial lighting, multiple backdrop setups, and high-end retouching for agency submissions and branding.</p>
+            <a href="/contact.html" class="spotlight-link">Book Portfolio <span aria-hidden="true">&rarr;</span></a>
+          </article>
+
+          <article class="spotlight-card reveal">
+            <div class="spotlight-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z" />
+                <line x1="3" y1="6" x2="21" y2="6" />
+                <path d="M16 10a4 4 0 0 1-8 0" />
+              </svg>
+            </div>
+            <h3>Product &amp; Ads</h3>
+            <p>Crisp e-commerce packshots, lifestyle setups, and commercial campaign visuals built to convert.</p>
+            <a href="/contact.html" class="spotlight-link">Book Commercial <span aria-hidden="true">&rarr;</span></a>
+          </article>
+
+          <article class="spotlight-card reveal">
+            <div class="spotlight-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" />
+                <polyline points="9 22 9 12 15 12 15 22" />
+              </svg>
+            </div>
+            <h3>Real Estate &amp; Interiors</h3>
+            <p>Wide-angle architectural framing, balanced lighting, and twilight exteriors that showcase every space.</p>
+            <a href="/contact.html" class="spotlight-link">Book Real Estate <span aria-hidden="true">&rarr;</span></a>
+          </article>
+        </div>
+
+        <div class="section-cta reveal">
+          <a href="/services.html" class="magic-outline-btn">
+            <span>Explore All Services</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M5 12h14" />
+              <path d="m12 5 7 7-7 7" />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Reviews Section (Light Mode + Magic UI Infinite Marquee) -->
+    <section class="home-section home-reviews" id="reviews" aria-labelledby="reviews-heading">
+      <div class="magic-dot-pattern" aria-hidden="true"></div>
+      <div class="home-container">
+        <header class="section-header reveal">
+          <span class="magic-pill">
+            <span class="magic-pill-dot" aria-hidden="true"></span>
+            Client Love
+          </span>
+          <h2 class="section-title" id="reviews-heading">
+            Kind <span class="magic-gradient-text">Words</span>
+          </h2>
+          <p class="section-subtitle">
+            Honest stories from couples, families, and brands we’ve had the joy of shooting.
+          </p>
+        </header>
+      </div>
+
+      <div class="marquee" aria-label="Client Reviews">
+        <div class="marquee-track">
+          <figure class="marquee-card">
+            <div class="marquee-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <blockquote>"They made us feel completely natural in front of the camera. Every golden-hour frame from our pre-wedding shoot looks like a film still."</blockquote>
+            <figcaption class="marquee-author">
+              <img src="https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=160&q=80" alt="Aarav &amp; Meera" loading="lazy" />
+              <div>
+                <strong>Aarav &amp; Meera</strong>
+                <span>Pre-Wedding Shoot</span>
+              </div>
+            </figcaption>
+          </figure>
+
+          <figure class="marquee-card">
+            <div class="marquee-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <blockquote>"Zero intrusive posing—they captured every candid laugh and emotional moment of our three-day wedding effortlessly."</blockquote>
+            <figcaption class="marquee-author">
+              <img src="https://images.unsplash.com/photo-1617627143750-d86bc21e42bb?auto=format&fit=crop&w=160&q=80" alt="Rohan &amp; Sneha" loading="lazy" />
+              <div>
+                <strong>Rohan &amp; Sneha</strong>
+                <span>Wedding Shoot</span>
+              </div>
+            </figcaption>
+          </figure>
+
+          <figure class="marquee-card">
+            <div class="marquee-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <blockquote>"Our e-commerce conversion rate jumped right after we launched with their product shots. Crisp lighting, fast turnaround."</blockquote>
+            <figcaption class="marquee-author">
+              <img src="https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=160&q=80" alt="Neha Sharma" loading="lazy" />
+              <div>
+                <strong>Neha Sharma</strong>
+                <span>Product Shoot</span>
+              </div>
+            </figcaption>
+          </figure>
+
+          <figure class="marquee-card">
+            <div class="marquee-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <blockquote>"So patient with our toddler! They turned what we thought would be a chaotic session into the sweetest family memories."</blockquote>
+            <figcaption class="marquee-author">
+              <img src="https://images.unsplash.com/photo-1617627143750-d86bc21e42bb?auto=format&fit=crop&w=160&q=80" alt="Priya Deshmukh" loading="lazy" />
+              <div>
+                <strong>Priya Deshmukh</strong>
+                <span>Kids Photoshoot</span>
+              </div>
+            </figcaption>
+          </figure>
+
+          <!-- Duplicate set for seamless infinite marquee loop -->
+          <figure class="marquee-card" aria-hidden="true">
+            <div class="marquee-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <blockquote>"They made us feel completely natural in front of the camera. Every golden-hour frame from our pre-wedding shoot looks like a film still."</blockquote>
+            <figcaption class="marquee-author">
+              <img src="https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=160&q=80" alt="" loading="lazy" />
+              <div>
+                <strong>Aarav &amp; Meera</strong>
+                <span>Pre-Wedding Shoot</span>
+              </div>
+            </figcaption>
+          </figure>
+
+          <figure class="marquee-card" aria-hidden="true">
+            <div class="marquee-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <blockquote>"Zero intrusive posing—they captured every candid laugh and emotional moment of our three-day wedding effortlessly."</blockquote>
+            <figcaption class="marquee-author">
+              <img src="https://images.unsplash.com/photo-1617627143750-d86bc21e42bb?auto=format&fit=crop&w=160&q=80" alt="" loading="lazy" />
+              <div>
+                <strong>Rohan &amp; Sneha</strong>
+                <span>Wedding Shoot</span>
+              </div>
+            </figcaption>
+          </figure>
+
+          <figure class="marquee-card" aria-hidden="true">
+            <div class="marquee-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <blockquote>"Our e-commerce conversion rate jumped right after we launched with their product shots. Crisp lighting, fast turnaround."</blockquote>
+            <figcaption class="marquee-author">
+              <img src="https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=160&q=80" alt="" loading="lazy" />
+              <div>
+                <strong>Neha Sharma</strong>
+                <span>Product Shoot</span>
+              </div>
+            </figcaption>
+          </figure>
+
+          <figure class="marquee-card" aria-hidden="true">
+            <div class="marquee-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <blockquote>"So patient with our toddler! They turned what we thought would be a chaotic session into the sweetest family memories."</blockquote>
+            <figcaption class="marquee-author">
+              <img src="https://images.unsplash.com/photo-1617627143750-d86bc21e42bb?auto=format&fit=crop&w=160&q=80" alt="" loading="lazy" />
+              <div>
+                <strong>Priya Deshmukh</strong>
+                <span>Kids Photoshoot</span>
+              </div>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <div class="home-container">
+        <div class="section-cta reveal">
+          <a href="/reviews.html" class="magic-outline-btn">
+            <span>Read All Reviews</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M5 12h14" />
+              <path d="m12 5 7 7-7 7" />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <footer class="home-footer">
+      <div class="home-container home-footer-inner">
+        <div class="home-footer-brand">
+          <img src="/studio-logo.jpg" alt="Your Studio Name logo" />
+          <span>Your Studio Name</span>
+        </div>
+        <div class="home-footer-links">
+          <a href="#home">Home</a>
+          <a href="/gallery.html">Gallery</a>
+          <a href="/services.html">Services</a>
+          <a href="/about.html">About</a>
+          <a href="/reviews.html">Reviews</a>
+          <a href="/contact.html">Contact</a>
+        </div>
+      </div>
+    </footer>
 
     <script type="module" src="/src/main.ts"></script>
   </body>
